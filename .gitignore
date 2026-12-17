@@ -1,0 +1,49 @@
+# Visual Studio / .NET standart .gitignore
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# Derleme ve paket çıktıları
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Test ve analiz çıktıları
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet paketleri
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Gizli yapılandırma ve ortam dosyaları (API anahtarları vb.)
+appsettings.Secret.json
+appsettings.*.Secret.json
+.env
+*.env
+secrets.json
+
+# İşletim sistemi geçici dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store
